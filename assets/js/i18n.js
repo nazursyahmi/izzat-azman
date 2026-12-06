@@ -119,7 +119,7 @@
   "contact.linkedin": "Berhubung dengan Izzat",
   "contact.linkedin.action": "Izzat Azman di LinkedIn",
   "contact.direct.note": "Hubungi Izzat secara langsung mengenai peluang profesional.",
-  "contact.whatsapp": "WhatsApp: +60 14-946 6234",
+  "contact.whatsapp": "WhatsApp: +60 13-678 2211",
   "contact.email": "E-mel: izatazman@gmail.com",
   "contact.title": "Hubungi",
   "contact.intro": "Untuk peluang profesional berkaitan latar belakang Izzat dalam strategi, pengurusan projek, dasar, kewangan dan pasaran modal.",
